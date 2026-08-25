@@ -1,0 +1,5 @@
+interface:
+  display_name: "Max 情绪板控画风"
+  short_description: "Max 参考图筛选、情绪板建模与双语提示词稳定画风工作流"
+  default_prompt: "Use $max-moodboard-style-control to turn my theme and references into a reusable moodboard and prompt system."
+
